@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Store | Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Sweet<span>Store</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="custom-cake.html">Custom Cake</a>
+      <a href="contact.html">Contact</a>
+      <a class="cart-link active" href="cart.html">Cart (2)</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="section-heading">
+      <p class="eyebrow">Your order</p>
+      <h1>Cart & Checkout</h1>
+    </div>
+
+    <div class="checkout-layout">
+      <div class="cart-box">
+        <h2>Selected Products</h2>
+
+        <div class="cart-item">
+          <span>Chocolate Truffle Cake</span>
+          <input type="number" value="1" min="1">
+          <strong>₹650</strong>
+        </div>
+
+        <div class="cart-item">
+          <span>Vanilla Cupcakes</span>
+          <input type="number" value="2" min="1">
+          <strong>₹240</strong>
+        </div>
+
+        <div class="total">
+          <span>Total</span>
+          <strong>₹890</strong>
+        </div>
+      </div>
+
+      <form class="checkout-form">
+        <h2>Delivery Details</h2>
+        <input type="text" placeholder="Full Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <textarea placeholder="Delivery Address" required></textarea>
+
+        <h3>Payment Method</h3>
+        <label><input type="radio" name="payment" checked> Cash on Delivery</label>
+        <label><input type="radio" name="payment"> UPI</label>
+        <label><input type="radio" name="payment"> Card Payment</label>
+
+        <a class="button full-button" href="contact.html">Place Order</a>
+      </form>
+    </div>
+  </section>
+
+  <footer><p>© 2026 Sweet Crumbs Bakery · Freshly baked with care.</p></footer>
+</body>
+</html>
